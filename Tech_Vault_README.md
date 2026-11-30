@@ -210,7 +210,7 @@ tech-vault/
 
 ## 16. Conclusion
 
-Tech Vault is planned as a simple technology marketplace that brings buyers and sellers together. The Agile approach helps the team organise the idea into user stories, prioritised backlog items and manageable sprints. The next stage is to turn the planned screens into a working prototype, test the main journeys and use feedback to improve the experience.
+Tech Vault is planned as a simple technology marketplace that brings buyers and sellers together. The Agile approach helps the team organise the idea into user stories, prioritised backlog items and manageable sprints. The next stage is to turn the planned screens into a working prototype, test the main journeys and use feedback to improve the experience.   
 
 ---
 
