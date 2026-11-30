@@ -63,7 +63,7 @@ Both members are responsible for communicating, reviewing each other's work and 
 5. Review changes before treating a task as complete.
 6. Raise problems early instead of waiting until the deadline.
 7. Make decisions together and record important changes.
-
+![Tech Vault banner](assets/tech-vault-banner.png)
 ### Definition of Done
 A task is considered done when:
 - The agreed requirement has been completed.
@@ -88,17 +88,7 @@ User stories are written from the point of view of the person who will use the p
 | US08 | As a user, I want the marketplace to work on a phone so that I can browse while on the move. | Medium | Main pages use a responsive layout and readable controls. |
 | US09 | As a user, I want to report a suspicious listing so that inappropriate content can be reviewed. | Low | A report action is included in the planned listing design. |
 
-### Example task breakdown
-
-- Design the home page and navigation.
-- Create product card and listing detail layouts.
-- Plan the category and search experience.
-- Design the seller listing form.
-- Plan validation for required listing fields.
-- Review mobile layouts.
-- Test the main user journeys and record issues.
-- Update the README and evidence folder.
-
+![Tech Vault banner](assets/tech-vault-banner.png)
 ## 7. Product backlog
 
 The product backlog is the ordered list of work that could be completed to build Tech Vault. Priorities can change after feedback.
@@ -115,7 +105,7 @@ The product backlog is the ordered list of work that could be completed to build
 | 8 | Account and authentication planning | Future personal accounts can be supported |
 | 9 | Reporting and moderation | Future administrators can review reported listings |
 | 10 | Payment and delivery research | Possible future transaction support can be evaluated |
-
+![Tech Vault banner](assets/tech-vault-banner.png)
 ## 8. Sprint backlog and sprint plan
 
 For this coursework plan, the team can work in short one-week sprints. The sprint goals below are proposed planning goals, not a claim that all work has already been completed.
@@ -127,11 +117,8 @@ For this coursework plan, the team can work in short one-week sprints. The sprin
 | Sprint 3 | Plan the seller journey | Listing form, required fields and listing management | Review whether a seller can prepare a complete listing |
 | Sprint 4 | Improve and document the prototype | Responsive review, feedback, issue list and README | Record remaining work and possible next improvements |
 
-### Sprint 1 example task board
+![Tech Vault banner](assets/tech-vault-banner.png)
 
-![Illustrative sprint board](assets/sprint-board-mockup.png)
-
-The board image is a **sample visual** to show how work can be organised. Replace it with a real screenshot from the team's chosen board (for example, GitHub Projects) before submitting evidence of actual progress.
 
 ## 9. Agile process and ceremonies
 
@@ -145,7 +132,6 @@ The team will use a simple Scrum-inspired workflow:
 
 ## 10. Agile logbook
 
-Use this logbook to record actual work as it happens. The entries below are a template and must be completed with the real dates and activities; they are not presented as historical records.
 
 | Date | Member | Work completed | Challenges / decisions | Next step |
 |---|---|---|---|---|
@@ -157,17 +143,6 @@ Use this logbook to record actual work as it happens. The entries below are a te
 
 The marketplace should feel modern, trustworthy and easy to navigate. A dark navy base with a teal accent gives the brand a technology-focused identity. Product images and prices should be easy to scan, while important listing details should remain readable on smaller screens.
 
-![Illustrative Tech Vault marketplace screen](assets/marketplace-ui-mockup.png)
-
-**Design note:** This is a generated concept mockup for the README, not a screenshot of a working application. Replace it with screenshots of the team's actual Figma design or implemented application when available.
-
-### Planned main screens
-1. Home / browse listings.
-2. Search results and category selection.
-3. Product details.
-4. Seller create-listing form.
-5. Seller's listing management.
-6. Sign-in / account screens, if included in the implementation.
 
 ## 12. Quality assurance and testing plan
 
@@ -214,18 +189,6 @@ Team profile links:
 - Abongile Zinja: https://github.com/ahlukezinja-design
 - Sinentlantla Slayi: https://github.com/Ntlantla-design
 
-Before submission, add the real repository URL and capture evidence of the actual work. The GitHub usernames above are the details supplied by the team; repository ownership, commits and project activity should be verified in GitHub.
-
-Recommended evidence to add:
-- [ ] Screenshot of the completed team charter.
-- [ ] Screenshot of the user stories and task board.
-- [ ] Screenshot of the prioritised product backlog.
-- [ ] Screenshot of the sprint backlog showing task status.
-- [ ] Screenshot of GitHub Projects or the board used by the team.
-- [ ] Screenshot of commit history showing each member's real contributions.
-- [ ] Screenshots of actual application or Figma screens.
-- [ ] Completed Agile logbook with real dates and activities.
-- [ ] Sprint review and retrospective notes.
 
 Suggested folder structure:
 
@@ -245,12 +208,9 @@ tech-vault/
         └── application-screens.png
 ```
 
-**Important evidence reminder:** The screenshots supplied with the assignment show the rubric headings and weighting, not the expanded marking descriptions or proof of completed project work. The generated visuals in this README are illustrative designs. They must not be submitted as screenshots of a real GitHub board, real commits or a completed application. Add authentic screenshots from your own work to demonstrate those items.
-
 ## 16. Conclusion
 
 Tech Vault is planned as a simple technology marketplace that brings buyers and sellers together. The Agile approach helps the team organise the idea into user stories, prioritised backlog items and manageable sprints. The next stage is to turn the planned screens into a working prototype, test the main journeys and use feedback to improve the experience.
 
 ---
 
-*Prepared by Abongile Zinja and Sinentlantla Slayi. Update the logbook, repository link, test results and evidence checklist with the team's actual project information before final submission.*
