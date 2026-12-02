@@ -133,11 +133,14 @@ The team will use a simple Scrum-inspired workflow:
 ## 10. Agile logbook
 
 
+## 10. Agile logbook
+
+
 | Date | Member | Work completed | Challenges / decisions | Next step |
 |---|---|---|---|---|
-| Add actual date | Abongile Zinja | Add the work completed | Add any challenge or decision | Add next task |
-| Add actual date | Sinentlantla Slayi | Add the work completed | Add any challenge or decision | Add next task |
-| Add actual date | Both | Add meeting or review outcome | Add agreed changes | Add next sprint action |
+| 5 October 2026| Abongile Zinja | Defined the Tech Vault problem statement, project vision, target stakeholders, user stories (US01–US09), and prioritised product backlog (1–10). | Decided to scope the project strictly as a planning and prototype concept, deferring live payment gateways and full user authentication to future iterations to keep sprint goals realistic. | Align with Sinentlantla on Sprint 2 deliverables and map acceptance criteria for the buyer browsing and search flows.|
+| 10 October 2026 | Sinentlantla Slayi |Planned the buyer and seller user experience, structured the product listing card layout, defined the product detail view, and outlined the seller listing form fields and mobile-first dark navy/teal design direction. |Ensured product listing fields (title, category, price, condition, description, image) stay concise so listings remain readable on smaller mobile screens without clutter.|Conduct a joint walkthrough of the planned buyer and seller screens and finalise the QA test scenarios (TC01–TC07). |
+| 15 November 2026 | Both |Completed Sprint 4 review of the README documentation, QA test plan (TC01–TC07), risk register, and individual/team reflections against the Definition of Done. | Agreed to maintain stricter sprint records, commit updates consistently to GitHub, and keep actual test results clearly separated from planned prototype functionality. | Turn the planned screens into a working interactive prototype, execute test cases TC01–TC07 with screenshot evidence, and refine features based on feedback. |
 
 ## 11. Product design direction
 
