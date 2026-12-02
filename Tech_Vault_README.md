@@ -65,7 +65,7 @@ Both members are responsible for communicating, reviewing each other's work and 
 7. Make decisions together and record important changes.
 
 
-![Agile Team Charter](assets/agile-team-charter.png)
+![Agile Team Charter](assets/team-charter.png)
 
 ### Definition of Done
 A task is considered done when:
@@ -186,13 +186,19 @@ Testing should focus on whether the planned features behave as expected. When a 
 
 Working on Tech Vault provides an opportunity to understand how an idea is turned into smaller tasks that a team can manage. The planning process requires more than deciding what the platform should look like. It also involves thinking about what buyers and sellers need, setting priorities and making sure that the requirements are clear. One lesson from this work is that communication matters because even a good plan can become difficult to follow when team members are not clear about their responsibilities. Going forward, I would keep the backlog updated and make sure that progress is supported by evidence.
 
+![Abongile's Contribution](assets/abongile-contribution.png)
 ### Sinentlantla Slayi
 
 This project highlights the importance of considering the user when planning a marketplace. Buyers need to find products without confusion, while sellers need a straightforward way to provide accurate information. Breaking the work into user stories makes the project easier to understand because each task is connected to a user need. I would continue improving the design by collecting feedback and checking that the screens are simple to use on both mobile and desktop devices.
 
+![Sinentlantla's Contribution](assets/Ntlantla-contribution.png)
+
 ### Team reflection
 
 As a team, we need to stay organised and communicate regularly so that the project moves forward. Agile planning helps us see what needs attention first and gives us a chance to review our work instead of leaving all improvements until the end. A key improvement for the next iteration is to keep stronger records of sprint discussions, completed tasks, feedback and changes. This will also make it easier to provide genuine evidence of our contribution.
+
+
+![Shared](assets/shared.png)
 
 ## 15. GitHub collaboration and evidence checklist
 
