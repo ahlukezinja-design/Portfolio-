@@ -63,7 +63,7 @@ Both members are responsible for communicating, reviewing each other's work and 
 5. Review changes before treating a task as complete.
 6. Raise problems early instead of waiting until the deadline.
 7. Make decisions together and record important changes.
-![Tech Vault banner](assets/tech-vault-banner.png)
+![Agile Team Charter](assets/agile-team-charter.png)
 ### Definition of Done
 A task is considered done when:
 - The agreed requirement has been completed.
@@ -88,7 +88,7 @@ User stories are written from the point of view of the person who will use the p
 | US08 | As a user, I want the marketplace to work on a phone so that I can browse while on the move. | Medium | Main pages use a responsive layout and readable controls. |
 | US09 | As a user, I want to report a suspicious listing so that inappropriate content can be reviewed. | Low | A report action is included in the planned listing design. |
 
-![Tech Vault banner](assets/tech-vault-banner.png)
+![User Story](assets/user-story.png)
 ## 7. Product backlog
 
 The product backlog is the ordered list of work that could be completed to build Tech Vault. Priorities can change after feedback.
@@ -105,7 +105,7 @@ The product backlog is the ordered list of work that could be completed to build
 | 8 | Account and authentication planning | Future personal accounts can be supported |
 | 9 | Reporting and moderation | Future administrators can review reported listings |
 | 10 | Payment and delivery research | Possible future transaction support can be evaluated |
-![Tech Vault banner](assets/tech-vault-banner.png)
+![Product Backlog](assets/product-backlog.png)
 ## 8. Sprint backlog and sprint plan
 
 For this coursework plan, the team can work in short one-week sprints. The sprint goals below are proposed planning goals, not a claim that all work has already been completed.
@@ -117,7 +117,7 @@ For this coursework plan, the team can work in short one-week sprints. The sprin
 | Sprint 3 | Plan the seller journey | Listing form, required fields and listing management | Review whether a seller can prepare a complete listing |
 | Sprint 4 | Improve and document the prototype | Responsive review, feedback, issue list and README | Record remaining work and possible next improvements |
 
-![Tech Vault banner](assets/tech-vault-banner.png)
+![Sprint Backlog](assets/sprint-backlog.png)
 
 
 ## 9. Agile process and ceremonies
@@ -130,7 +130,6 @@ The team will use a simple Scrum-inspired workflow:
 - **Retrospective:** Discuss what worked, what was difficult and what should change in the next sprint.
 - **Backlog refinement:** Clarify, split and reprioritise upcoming work.
 
-## 10. Agile logbook
 
 
 ## 10. Agile logbook
@@ -192,24 +191,6 @@ Team profile links:
 - Abongile Zinja: https://github.com/ahlukezinja-design
 - Sinentlantla Slayi: https://github.com/Ntlantla-design
 
-
-Suggested folder structure:
-
-```text
-tech-vault/
-├── README.md
-└── assets/
-    ├── tech-vault-banner.png
-    ├── marketplace-ui-mockup.png
-    ├── sprint-board-mockup.png
-    └── evidence/
-        ├── team-charter.png
-        ├── user-stories.png
-        ├── product-backlog.png
-        ├── sprint-backlog.png
-        ├── github-commits.png
-        └── application-screens.png
-```
 
 ## 16. Conclusion
 
