@@ -13,7 +13,7 @@ Tech Vault is a proposed online marketplace where people can buy and sell techno
 
 We chose this idea because people often upgrade their devices while their older equipment is still useful. Tech Vault aims to make it easier for sellers to list those products and for buyers to compare options before contacting a seller or completing a purchase.
 
-**The project described in this README is a planning and prototype concept.** It does not claim that a live payment system, delivery service, user authentication or production marketplace has already been deployed.
+
 
 ## 2. Problem statement
 
@@ -63,7 +63,10 @@ Both members are responsible for communicating, reviewing each other's work and 
 5. Review changes before treating a task as complete.
 6. Raise problems early instead of waiting until the deadline.
 7. Make decisions together and record important changes.
+
+
 ![Agile Team Charter](assets/agile-team-charter.png)
+
 ### Definition of Done
 A task is considered done when:
 - The agreed requirement has been completed.
@@ -88,7 +91,9 @@ User stories are written from the point of view of the person who will use the p
 | US08 | As a user, I want the marketplace to work on a phone so that I can browse while on the move. | Medium | Main pages use a responsive layout and readable controls. |
 | US09 | As a user, I want to report a suspicious listing so that inappropriate content can be reviewed. | Low | A report action is included in the planned listing design. |
 
+
 ![User Story](assets/user-story.png)
+
 ## 7. Product backlog
 
 The product backlog is the ordered list of work that could be completed to build Tech Vault. Priorities can change after feedback.
@@ -105,7 +110,10 @@ The product backlog is the ordered list of work that could be completed to build
 | 8 | Account and authentication planning | Future personal accounts can be supported |
 | 9 | Reporting and moderation | Future administrators can review reported listings |
 | 10 | Payment and delivery research | Possible future transaction support can be evaluated |
+
+
 ![Product Backlog](assets/product-backlog.png)
+
 ## 8. Sprint backlog and sprint plan
 
 For this coursework plan, the team can work in short one-week sprints. The sprint goals below are proposed planning goals, not a claim that all work has already been completed.
@@ -116,6 +124,7 @@ For this coursework plan, the team can work in short one-week sprints. The sprin
 | Sprint 2 | Plan the main marketplace experience | Home page, navigation, product cards and product details | Review whether a buyer can find and understand a listing |
 | Sprint 3 | Plan the seller journey | Listing form, required fields and listing management | Review whether a seller can prepare a complete listing |
 | Sprint 4 | Improve and document the prototype | Responsive review, feedback, issue list and README | Record remaining work and possible next improvements |
+
 
 ![Sprint Backlog](assets/sprint-backlog.png)
 
